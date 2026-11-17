@@ -22,9 +22,9 @@ Recent open source work.
 
 ## Latest writing
 
+- [Elysium is live on Hyperliquid. Here&#x27;s what the Arbitrum stack lets you build.](https://bengreenberg.dev/blog/elysium-is-live-on-hyperliquid-here-s-what-the-arbitrum-stack-lets-you-build/) · Nov 12, 2026
+- [Your Agent Has a Side Door: Testing MCP Policy Beyond the Tool List](https://bengreenberg.dev/blog/your-agent-has-a-side-door-testing-mcp-policy-beyond-the-tool-list/) · Nov 3, 2026
 - [Your private onchain app is useless if it&#x27;s slow.](https://bengreenberg.dev/blog/your-private-onchain-app-is-useless-if-it-s-slow/) · Nov 2, 2026
-- [My water heater switch only answered to its own app. Now my OpenClaw assistant runs it.](https://bengreenberg.dev/blog/my-water-heater-switch-only-answered-to-its-own-app-now-my-openclaw-assistant-runs-it/) · Oct 31, 2026
-- [USDG markets are live. Your integration can be next.](https://bengreenberg.dev/blog/usdg-markets-are-live-your-integration-can-be-next/) · Oct 23, 2026
 
 [All writing](https://www.bengreenberg.dev/blog?ref=github-profile)
 

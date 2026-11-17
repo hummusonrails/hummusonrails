@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "title": "Elysium is live on Hyperliquid. Here's what the Arbitrum stack lets you build.",
+   "url": "https://bengreenberg.dev/blog/elysium-is-live-on-hyperliquid-here-s-what-the-arbitrum-stack-lets-you-build/",
+   "date": "2026-11-12"
+  },
+  {
+   "title": "Your Agent Has a Side Door: Testing MCP Policy Beyond the Tool List",
+   "url": "https://bengreenberg.dev/blog/your-agent-has-a-side-door-testing-mcp-policy-beyond-the-tool-list/",
+   "date": "2026-11-03"
+  },
+  {
    "title": "Your private onchain app is useless if it's slow.",
    "url": "https://bengreenberg.dev/blog/your-private-onchain-app-is-useless-if-it-s-slow/",
    "date": "2026-11-02"
@@ -19,16 +29,6 @@
    "title": "Your MCP Debug Log Should Not Become a Credential Store",
    "url": "https://bengreenberg.dev/blog/your-mcp-debug-log-should-not-become-a-credential-store/",
    "date": "2026-10-15"
-  },
-  {
-   "title": "Jev answers in half a second. I still moved my private decisions to a local model.",
-   "url": "https://bengreenberg.dev/blog/jev-answers-in-half-a-second-i-still-moved-my-private-decisions-to-a-local-model/",
-   "date": "2026-10-06"
-  },
-  {
-   "title": "What stateless MCP changes for gateways",
-   "url": "https://bengreenberg.dev/blog/what-stateless-mcp-changes-for-gateways/",
-   "date": "2026-10-05"
   }
  ],
  "video": {
