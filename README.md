@@ -30,9 +30,9 @@ Recent open source work.
 
 ## Latest video
 
-<a href="https://www.youtube.com/watch?v=pxveXXIFYLM"><img src="https://i.ytimg.com/vi/pxveXXIFYLM/mqdefault.jpg" alt="Watch on YouTube: 4 New AAIF Projects, 4 Real Jobs: Agent Skills, Open Responses, OpenEnv, OpenSandbox" width="320"></a>
+<a href="https://www.youtube.com/watch?v=A_-Mc-aVZMU"><img src="https://i.ytimg.com/vi/A_-Mc-aVZMU/mqdefault.jpg" alt="Watch on YouTube: Nobody at This Jerusalem AI Summit Asked Which Model Was Best" width="320"></a>
 
-[4 New AAIF Projects, 4 Real Jobs: Agent Skills, Open Responses, OpenEnv, OpenSandbox](https://www.youtube.com/watch?v=pxveXXIFYLM) · Oct 24, 2026
+[Nobody at This Jerusalem AI Summit Asked Which Model Was Best](https://www.youtube.com/watch?v=A_-Mc-aVZMU) · Nov 17, 2026
 
 ## Recent talks
 
