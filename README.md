@@ -30,9 +30,9 @@ Recent open source work.
 
 ## Latest video
 
-<a href="https://www.youtube.com/watch?v=A_-Mc-aVZMU"><img src="https://i.ytimg.com/vi/A_-Mc-aVZMU/mqdefault.jpg" alt="Watch on YouTube: Nobody at This Jerusalem AI Summit Asked Which Model Was Best" width="320"></a>
+<a href="https://www.youtube.com/watch?v=4ATI1PPBljY"><img src="https://i.ytimg.com/vi/4ATI1PPBljY/mqdefault.jpg" alt="Watch on YouTube: Astra vs Sol: 10 Minutes. One Prompt. Ship or Fail." width="320"></a>
 
-[Nobody at This Jerusalem AI Summit Asked Which Model Was Best](https://www.youtube.com/watch?v=A_-Mc-aVZMU) · Nov 17, 2026
+[Astra vs Sol: 10 Minutes. One Prompt. Ship or Fail.](https://www.youtube.com/watch?v=4ATI1PPBljY) · Nov 23, 2026
 
 ## Recent talks
 
