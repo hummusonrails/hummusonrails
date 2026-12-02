@@ -30,9 +30,9 @@ Recent open source work.
 
 ## Latest video
 
-<a href="https://www.youtube.com/watch?v=4ATI1PPBljY"><img src="https://i.ytimg.com/vi/4ATI1PPBljY/mqdefault.jpg" alt="Watch on YouTube: Astra vs Sol: 10 Minutes. One Prompt. Ship or Fail." width="320"></a>
+<a href="https://www.youtube.com/watch?v=RUIlBLA8e6E"><img src="https://i.ytimg.com/vi/RUIlBLA8e6E/mqdefault.jpg" alt="Watch on YouTube: Codex Cloud has a desktop. I gave it a browser game to play." width="320"></a>
 
-[Astra vs Sol: 10 Minutes. One Prompt. Ship or Fail.](https://www.youtube.com/watch?v=4ATI1PPBljY) · Nov 23, 2026
+[Codex Cloud has a desktop. I gave it a browser game to play.](https://www.youtube.com/watch?v=RUIlBLA8e6E) · Dec 1, 2026
 
 ## Recent talks
 
