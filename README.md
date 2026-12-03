@@ -30,9 +30,9 @@ Recent open source work.
 
 ## Latest video
 
-<a href="https://www.youtube.com/watch?v=RUIlBLA8e6E"><img src="https://i.ytimg.com/vi/RUIlBLA8e6E/mqdefault.jpg" alt="Watch on YouTube: Codex Cloud has a desktop. I gave it a browser game to play." width="320"></a>
+<a href="https://www.youtube.com/watch?v=PGXGYCHC54I"><img src="https://i.ytimg.com/vi/PGXGYCHC54I/mqdefault.jpg" alt="Watch on YouTube: MCP Inspector 2.17 fails empty skills. The wrong skill still passes." width="320"></a>
 
-[Codex Cloud has a desktop. I gave it a browser game to play.](https://www.youtube.com/watch?v=RUIlBLA8e6E) · Dec 1, 2026
+[MCP Inspector 2.17 fails empty skills. The wrong skill still passes.](https://www.youtube.com/watch?v=PGXGYCHC54I) · Dec 2, 2026
 
 ## Recent talks
 
