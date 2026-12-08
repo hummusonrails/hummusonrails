@@ -10,6 +10,13 @@ I lead developer relations at [Arbitrum](https://arbitrum.io) and I am an [AAIF]
 
 I write [Code and Conduct](https://codeplusconduct.substack.com), a newsletter about technology, ethics, and the people between them. **[Subscribe here](https://codeplusconduct.substack.com/subscribe).**
 
+## Recognition
+
+- [Agentic AI Foundation Established Ambassador](https://www.credly.com/badges/90596ac1-e38b-47e2-8450-5c22135aaa43) · The Linux Foundation, with the [Master Explainer](https://www.credly.com/badges/ba598aa2-f120-4717-8f39-6f6cd36da181) and [Build Along Boss](https://www.credly.com/badges/2c1ecc51-09cd-47ad-aa0b-d35c01b334e6) badges
+- [OpenAI Codex Ambassador](https://developers.openai.com/community/codex-ambassadors)
+- [Docker Captain](https://www.docker.com/community/captains/)
+- [Ruby Central](https://rubycentral.org) board member · term finished
+
 ## Open source
 
 Recent open source work.
