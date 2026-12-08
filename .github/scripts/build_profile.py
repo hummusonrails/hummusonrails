@@ -385,7 +385,7 @@ Recent open source work.
 {nav}
 </p>
 
-I lead developer relations at [Arbitrum](https://arbitrum.io) and I am an [AAIF](https://aaif.io) Ambassador. I wrote [*Vector Search with JavaScript*](https://pragprog.com/titles/bgvector/vector-search-with-javascript/) for The Pragmatic Bookshelf, and I spent a decade in adult education and community organizing that I bring with me to my work in building developer communities.
+I lead developer relations at [Arbitrum](https://arbitrum.io). I wrote [*Vector Search with JavaScript*](https://pragprog.com/titles/bgvector/vector-search-with-javascript/) for The Pragmatic Bookshelf, and I spent a decade in adult education and community organizing that I bring with me to my work in building developer communities.
 
 I write [Code and Conduct]({NEWSLETTER}), a newsletter about technology, ethics, and the people between them. **[Subscribe here]({NEWSLETTER}/subscribe).**
 
