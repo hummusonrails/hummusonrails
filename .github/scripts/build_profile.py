@@ -163,7 +163,7 @@ def label(s: str, x: float, y: float, size: float, fill: str, anchor="start") ->
     return text(mono(medium=True), s.upper(), x, y, size, fill, track=0.12, anchor=anchor)
 
 
-HERO_LINES = ("DEVELOPER RELATIONS · AUTHOR · AAIF AMBASSADOR", "TECHNOLOGY, ETHICS, AND THE PEOPLE BETWEEN THEM")
+HERO_LINES = ("DEVELOPER RELATIONS · AUTHOR", "TECHNOLOGY, ETHICS, AND THE PEOPLE BETWEEN THEM")
 
 
 # ---------------------------------------------------------------- cards
