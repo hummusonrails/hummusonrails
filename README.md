@@ -22,9 +22,9 @@ Recent open source work.
 
 ## Latest writing
 
+- [Your MCP server can pass verification without the skill you shipped it for](https://bengreenberg.dev/blog/your-mcp-server-can-pass-verification-without-the-skill-you-shipped-it-for/) · Dec 3, 2026
+- [Codex Cloud can open a browser now. I let it play the game it built.](https://bengreenberg.dev/blog/codex-cloud-can-open-a-browser-now-i-let-it-play-the-game-it-built/) · Dec 1, 2026
 - [Elysium is live on Hyperliquid. Here&#x27;s what the Arbitrum stack lets you build.](https://bengreenberg.dev/blog/elysium-is-live-on-hyperliquid-here-s-what-the-arbitrum-stack-lets-you-build/) · Nov 12, 2026
-- [Your Agent Has a Side Door: Testing MCP Policy Beyond the Tool List](https://bengreenberg.dev/blog/your-agent-has-a-side-door-testing-mcp-policy-beyond-the-tool-list/) · Nov 3, 2026
-- [Your private onchain app is useless if it&#x27;s slow.](https://bengreenberg.dev/blog/your-private-onchain-app-is-useless-if-it-s-slow/) · Nov 2, 2026
 
 [All writing](https://www.bengreenberg.dev/blog?ref=github-profile)
 

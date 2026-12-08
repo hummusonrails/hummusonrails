@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "title": "Your MCP server can pass verification without the skill you shipped it for",
+   "url": "https://bengreenberg.dev/blog/your-mcp-server-can-pass-verification-without-the-skill-you-shipped-it-for/",
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Codex Cloud can open a browser now. I let it play the game it built.",
+   "url": "https://bengreenberg.dev/blog/codex-cloud-can-open-a-browser-now-i-let-it-play-the-game-it-built/",
+   "date": "2026-12-01"
+  },
+  {
    "title": "Elysium is live on Hyperliquid. Here's what the Arbitrum stack lets you build.",
    "url": "https://bengreenberg.dev/blog/elysium-is-live-on-hyperliquid-here-s-what-the-arbitrum-stack-lets-you-build/",
    "date": "2026-11-12"
@@ -19,16 +29,6 @@
    "title": "My water heater switch only answered to its own app. Now my OpenClaw assistant runs it.",
    "url": "https://bengreenberg.dev/blog/my-water-heater-switch-only-answered-to-its-own-app-now-my-openclaw-assistant-runs-it/",
    "date": "2026-10-31"
-  },
-  {
-   "title": "USDG markets are live. Your integration can be next.",
-   "url": "https://bengreenberg.dev/blog/usdg-markets-are-live-your-integration-can-be-next/",
-   "date": "2026-10-23"
-  },
-  {
-   "title": "Your MCP Debug Log Should Not Become a Credential Store",
-   "url": "https://bengreenberg.dev/blog/your-mcp-debug-log-should-not-become-a-credential-store/",
-   "date": "2026-10-15"
   }
  ],
  "video": {
