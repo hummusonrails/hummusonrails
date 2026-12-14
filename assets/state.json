@@ -40,6 +40,13 @@
  "contributions": [
   {
    "repo": "openclaw/openclaw",
+   "number": 205980,
+   "title": "fix(usage): skip removed internal sessions in the background usage refresh",
+   "url": "https://github.com/openclaw/openclaw/pull/205980",
+   "merged_at": "2026-12-13T07:03:05Z"
+  },
+  {
+   "repo": "openclaw/openclaw",
    "number": 192062,
    "title": "fix: report size mismatches in OpenAI subscription image generation",
    "url": "https://github.com/openclaw/openclaw/pull/192062",
@@ -51,13 +58,6 @@
    "title": "fix(providers): report Bedrock truncation with streaming disabled",
    "url": "https://github.com/aaif-goose/goose/pull/13266",
    "merged_at": "2026-11-10T10:31:21Z"
-  },
-  {
-   "repo": "openclaw/openclaw",
-   "number": 191737,
-   "title": "fix: omit progress text from cron output on claude-cli",
-   "url": "https://github.com/openclaw/openclaw/pull/191737",
-   "merged_at": "2026-11-03T08:11:38Z"
   }
  ],
  "talks": [
